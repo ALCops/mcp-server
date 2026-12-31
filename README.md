@@ -5,6 +5,8 @@
 [![Build](https://img.shields.io/github/actions/workflow/status/ALCops/mcp-server/build-and-release.yml?logo=github&label=Build)](https://github.com/ALCops/mcp-server/actions)
 [![License](https://img.shields.io/github/license/ALCops/mcp-server)](LICENSE)
 
+> **Version 1.0 is being built in [ALCops/dotnet-tool](https://github.com/ALCops/dotnet-tool).** Fixes for 0.x still ship from this repository until the first 1.0 alpha is out. Please open new issues in the [new repository](https://github.com/ALCops/dotnet-tool/issues).
+
 An [MCP](https://modelcontextprotocol.io/) server that brings AL **code fixes** to AI assistants, and re-exposes Microsoft's own AL MCP tools alongside them. Lets Claude, Cursor, and other MCP clients compile Business Central AL projects, browse rules, and apply fixes — all without leaving the conversation.
 
 Microsoft's `almcp` covers compiling, diagnostics, symbols, publishing, tests and translations, but has no code-fix capability at all (its LSP mode explicitly advertises `CodeActionProvider = false`) and no way to enumerate rules. Those two gaps are what this server adds; everything else it proxies straight through, so you get one endpoint instead of two.
